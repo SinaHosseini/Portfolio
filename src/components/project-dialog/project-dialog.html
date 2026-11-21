@@ -1,0 +1,18 @@
+{{{ gallery }}}
+<p class="lead">{{ summary }}</p>
+<div class="row g-4">
+  <div class="col-md-7">
+    <h6 data-i18n="dlg.problem"></h6><p>{{ problem }}</p>
+    <h6 data-i18n="dlg.solution"></h6><p>{{ solution }}</p>
+  </div>
+  <div class="col-md-5">
+    <h6 data-i18n="dlg.features"></h6><ul class="ps-3">{{{ feats }}}</ul>
+    <h6 data-i18n="dlg.role"></h6><p>{{ role }}</p>
+    <h6 data-i18n="dlg.stack"></h6><p>{{{ chips }}}</p>
+  </div>
+</div>
+<div class="d-flex flex-wrap align-items-center gap-2 mt-2">
+  {{{ live }}}
+  <a class="btn btn-primary" href="{{ mail }}" data-i18n="dlg.discuss"></a>
+  <a class="small" href="{{ gmail }}" target="_blank" rel="noopener" data-i18n="dlg.gmail"></a>
+</div>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    try {
+      var d = document.documentElement, l = localStorage.getItem('lang') === 'fa' ? 'fa' : 'en';
+      d.lang = l; d.dir = l === 'fa' ? 'rtl' : 'ltr';
+      d.dataset.bsTheme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    } catch (e) { }
+  </script>
+  <title>Sina Hosseini Vaez | ASP.NET Core Backend and Full-stack Developer</title>
+  <meta name="description" content="Custom business software built around your rules. ASP.NET Core backend and full-stack developer: accounting, jewellery trade, inspection, elections and operations systems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sina Hosseini Vaez | ASP.NET Core Developer" />
+  <meta property="og:description" content="Custom business software built around your rules. See the systems I have built." />
+  <meta name="theme-color" content="#2f5bff" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>

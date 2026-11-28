@@ -4,7 +4,16 @@ const io = new IntersectionObserver((es) => es.forEach((e) => {
   if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) }
 }), { threshold: 0.12 })
 
-export const reveal = (root = document) => root.querySelectorAll('.zi:not(.in)').forEach((el) => io.observe(el))
+export const reveal = (root = document) => {
+  root.querySelectorAll('.zi:not(.in)').forEach((el) => {
+    const rect = el.getBoundingClientRect()
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      el.classList.add('in')
+    } else {
+      io.observe(el)
+    }
+  })
+}
 
 export function initCursor() {
   if (matchMedia('(pointer:coarse)').matches || matchMedia('(prefers-reduced-motion:reduce)').matches) return

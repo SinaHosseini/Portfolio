@@ -2,6 +2,7 @@ import { Component } from '../../core/component.js'
 import { i18n } from '../../core/i18n.js'
 import { esc } from '../../core/fx.js'
 import { mailLinks } from '../../core/mail.js'
+import { CONTACT_EMAIL } from '../../core/config.js'
 import tpl from './contact.html?raw'
 
 export class Contact extends Component {
@@ -14,7 +15,7 @@ export class Contact extends Component {
     this.listen(this.el, 'click', async (e) => {
       const b = e.target.closest('[data-act=copy]')
       if (!b) return
-      await navigator.clipboard.writeText('sshosseinivaez@gmail.com')
+      await navigator.clipboard.writeText(CONTACT_EMAIL)
       b.textContent = i18n.t('contact.copied')
       setTimeout(() => (b.textContent = i18n.t('contact.copy')), 1600)
     })

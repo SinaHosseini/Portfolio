@@ -32,6 +32,7 @@ export class ProjectDialog extends Dialog {
   }
 
   mount() {
+    this.i = 0   // ← ریست ایندکس هر بار که دیالوگ باز می‌شود
     this.listen(this.el, 'click', (e) => {
       const g = e.target.closest('[data-go]')
       if (!g) return
